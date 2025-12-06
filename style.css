@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url(./images/bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: auto;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 600px;
+    /* border: 1px solid red; */
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(30px);
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(248, 248, 248, 0.5)
+}
+
+.drop-down {
+    width: 100%;
+}
+
+.box .drop-down select {
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    margin: 10px;
+    background: transparent;
+    color: #fff;
+    border-radius: 10px;
+}
+.box .drop-down select option{
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.922);
+}
+.box .drop-down #details{
+    color: #fff;
+    font-family: sans-serif;
+    padding: 10px;
+    line-height: 2rem;
+}
