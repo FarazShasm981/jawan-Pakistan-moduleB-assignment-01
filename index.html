@@ -8,21 +8,21 @@
   </head>
   <body>
     <div class="container">
+      <h2 class="Heading">Mobile Filteration App</h2>
       <div class="box">
         <div class="drop-down">
-          <select name="slct1" id="brand" onchange="loadModels()">
+          <select name="" id="brand" onchange="searchModels()">
             <option value="">Select Brand</option>
-            <!-- <option value="samsung">Samsung</option>
-            <option value="apple">Apple</option> -->
           </select>
-          <select name="slct2" id="model" onchange="showDetails()">
+          <select name="" id="model">
             <option value="">Select Model</option>
           </select>
-          <div id="details"></div>
+          <input type="button" onclick="getData()" class="btn" value="Search">
         </div>
+        <div id="details"></div>
       </div>
     </div>
-  
+
     <script src="app.js"></script>
   </body>
 </html>

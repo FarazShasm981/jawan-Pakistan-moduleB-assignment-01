@@ -3,7 +3,7 @@ var mobiles = {
     iphone7: {
       processor: "Snapdragon 8 Gen 2",
       memory: {
-        ram: 12,
+        ram : "12GB",
         storage: 512,
       },
       camera: {
@@ -23,7 +23,7 @@ var mobiles = {
     iphone8: {
       processor: "Snapdragon 12 Gen 5",
       memory: {
-        ram: 8,
+        ram: "8GB",
         storage: 256,
       },
       brand: "iphone",
@@ -43,7 +43,7 @@ var mobiles = {
     iphone8plus: {
       processor: "Snapdragon 5 Gen 6",
       memory: {
-        ram: 8,
+        ram: "8GB",
         storage: 128,
       },
       brand: "iphone",
@@ -64,7 +64,7 @@ var mobiles = {
     iphoneX: {
       processor: "Snapdragon 5 Gen 4",
       memory: {
-        ram: 8,
+        ram: "8GB",
         storage: 256,
       },
       brand: "iphone",
@@ -85,7 +85,7 @@ var mobiles = {
     iphone11: {
       processor: "Snapdragon 7 Gen 9",
       memory: {
-        ram: 16,
+        ram: "16GB",
         storage: 512,
       },
       camera: {
@@ -113,11 +113,11 @@ var mobiles = {
         panelType: "AMOLED",
         refreshRate: 120,
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       processor: "Snapdragon 8 Gen 1",
       memory: {
-        ram: 8,
+        ram: "8GB",
         storage: 256,
       },
       camera: {
@@ -140,10 +140,10 @@ var mobiles = {
         panelType: "AMOLED",
         refreshRate: 100,
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
       processor: "Snapdragon 7 Gen 5",
       memory: {
-        ram: 12,
+        ram: "12GB",
         storage: 256,
       },
       camera: {
@@ -154,7 +154,7 @@ var mobiles = {
         },
         front: "32MP",
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       battery: 5000,
       operatingSystem: "Android 11",
@@ -169,7 +169,7 @@ var mobiles = {
         panelType: "AMOLED",
         refreshRate: 150,
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       processor: "Snapdragon 8 Gen 4",
       memory: {
@@ -197,11 +197,11 @@ var mobiles = {
         panelType: "AMOLED",
         refreshRate: 180,
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       processor: "Snapdragon 12 Gen 1",
       memory: {
-        ram: 12,
+        ram: '12GB',
         storage: 512,
       },
       camera: {
@@ -225,11 +225,11 @@ var mobiles = {
         panelType: "AMOLED",
         refreshRate: 100,
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       processor: "Snapdragon 8 Gen 6",
       memory: {
-        ram: 12,
+        ram: "12GB",
         storage: 256,
       },
       camera: {
@@ -258,7 +258,7 @@ var mobiles = {
         ram: 12,
         storage: 512,
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       camera: {
         rear: {
@@ -282,7 +282,7 @@ var mobiles = {
         resolution: "FHD+ (1080 x 2400 pixels)",
         type: "AMOLED",
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       processor: "Qualcomm Snapdragon 8 Gen 1", // Replace with specific processor
       memory: {
@@ -320,7 +320,7 @@ var mobiles = {
         ram: "8GB",
         storage: "256GB",
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       camera: {
         rear: {
@@ -353,7 +353,7 @@ var mobiles = {
         ram: "12GB",
         storage: "128GB",
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       camera: {
         rear: {
@@ -386,7 +386,7 @@ var mobiles = {
         ram: "12GB",
         storage: "256GB",
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       camera: {
         rear: {
@@ -414,7 +414,7 @@ var mobiles = {
         resolution: "FHD+ (1480 x 2400 pixels)",
         type: "AMOLED",
       },
-      brand: "xiomi",
+      brand: "Xiaomi",
 
       processor: "Qualcomm Snapdragon 8 Gen 1", // Replace with specific processor
       memory: {
@@ -453,12 +453,12 @@ var mobiles = {
       // Processor & Memory
       processor: "Snapdragon 8 Gen 2", // Replace with actual processor
       memory: {
-        ram: 12,
+        ram: "12GB",
         storage: 512,
       },
 
       // Cameras
-      rearCamera: {
+      camera: {
         megapixel: 108,
         features: ["10x Optical Zoom", "Night Mode", "8K Video Recording"],
       },
@@ -467,7 +467,7 @@ var mobiles = {
       },
 
       // Battery
-      batteryCapacity: 5000, // mAh
+      battery: 5000, // mAh
       fastCharging: "45W Super Fast Charging",
 
       // Operating System
@@ -490,12 +490,12 @@ var mobiles = {
       // Processor & Memory
       processor: "Snapdragon 9 Gen 4", // Replace with actual processor
       memory: {
-        ram: 8,
+        ram: "8GB",
         storage: 128,
       },
 
       // Cameras
-      rearCamera: {
+      camera: {
         megapixel: 112,
         features: ["10x Optical Zoom", "Night Mode", "8K Video Recording"],
       },
@@ -504,7 +504,7 @@ var mobiles = {
       },
 
       // Battery
-      batteryCapacity: 8000, // mAh
+      battery: 8000, // mAh
       fastCharging: "45W Super Fast Charging",
 
       // Operating System
@@ -527,12 +527,12 @@ var mobiles = {
       // Processor & Memory
       processor: "Snapdragon 8 Gen 10", // Replace with actual processor
       memory: {
-        ram: 4,
+        ram: "4GB",
         storage: 64,
       },
 
       // Cameras
-      rearCamera: {
+      camera: {
         megapixel: 108,
         features: ["10x Optical Zoom", "Night Mode", "8K Video Recording"],
       },
@@ -541,7 +541,7 @@ var mobiles = {
       },
 
       // Battery
-      batteryCapacity: 5000, // mAh
+      battery: 5000, // mAh
       fastCharging: "45W Super Fast Charging",
 
       // Operating System
@@ -564,12 +564,12 @@ var mobiles = {
       // Processor & Memory
       processor: "Snapdragon 8 Gen 2", // Replace with actual processor
       memory: {
-        ram: 6,
+        ram: "6GB",
         storage: 64,
       },
 
       // Cameras
-      rearCamera: {
+      camera: {
         megapixel: 108,
         features: ["10x Optical Zoom", "Night Mode", "8K Video Recording"],
       },
@@ -578,7 +578,7 @@ var mobiles = {
       },
 
       // Battery
-      batteryCapacity: 20000, // mAh
+      battery: 20000, // mAh
       fastCharging: "65W Super Fast Charging",
 
       // Operating System
@@ -601,12 +601,12 @@ var mobiles = {
       // Processor & Memory
       processor: "Snapdragon 12 Gen 24", // Replace with actual processor
       memory: {
-        ram: 12,
+        ram: "12GB",
         storage: 512,
       },
 
       // Cameras
-      rearCamera: {
+      camera: {
         megapixel: 158,
         features: ["10x Optical Zoom", "Night Mode", "8K Video Recording"],
       },
@@ -615,7 +615,7 @@ var mobiles = {
       },
 
       // Battery
-      batteryCapacity: 20000, // mAh
+      battery: 20000, // mAh
       fastCharging: "85W Super Fast Charging",
 
       // Operating System
@@ -629,37 +629,44 @@ var mobiles = {
   },
 };
 
+let brand = document.getElementById("brand");
+let model = document.getElementById("model");
+let div = document.getElementById("details");
+let innerKeys = Object.keys(mobiles);
+console.log(innerKeys);
+for (var i = 0; i < innerKeys.length; i++) {
+  brand.innerHTML += `<option>${innerKeys[i]}</option>`;
+}
 
-function loadModels() {
-  let brandName = document.getElementById('brand');
-  let modelName = document.getElementById('model');
-  brandName.innerHTML = "";
-  let brandNameVal = brandName.value
-  let brandNameObj = Object.keys(mobiles);
-  console.log(brandNameObj);
-  for(var i = 0 ; i < brandNameObj.length ; i++){
-    // console.log(brandNameObj[i]);
-    let CrOption = document.createElement("option");
-    CrOption.innerHTML = brandNameObj[i]
-    console.log(CrOption);
-    brandNameVal = CrOption
-    console.log(brandNameVal);
-    console.log(brandName);
-    brandName.appendChild(brandNameVal)
+function searchModels() {
+  let brandValue = brand.value;
+  console.log(brandValue);
+  let innerInnerKeys = Object.keys(mobiles[brandValue]);
+  console.log(innerInnerKeys);
+
+  for (var i = 0; i < innerInnerKeys.length; i++) {
+    model.innerHTML += `<option>${innerInnerKeys[i]}</option>`;
   }
+  console.log("on change function");
+}
+function getData() {
+  let b = mobiles[model.value];
+  let modelValue = mobiles[brand.value][model.value];
+  console.log(modelValue);
   
-   
-}
-loadModels()
-function showDetails() {
-  let brand = document.getElementById("brand").value;
-  let model = document.getElementById("model").value;
+  let camera = modelValue.memory.ram ;
+  console.log(camera);
+  
 
-  let details = data[brand][model];
 
-  document.getElementById("details").innerHTML = `
-        <h3>${details.name}</h3>
-        <p>RAM: ${details.ram}</p>
-        <p>Storage: ${details.storage}</p>
-    `;
+  div.innerHTML = `<div>
+ <h2>Model Brand : ${modelValue.brand}</h2>
+ <h2>Processor : ${modelValue.processor}</h2>
+ <h2>RAM : ${modelValue.memory.ram}</h2>
+ <h2>Storage : ${modelValue.memory.storage}GB</h2>
+ <h2>Operating System : ${modelValue.operatingSystem}</h2>
+ <h2>Battery Capacity : ${modelValue.battery}MAH</h2>
+ </div>`;
 }
+
+

@@ -11,18 +11,24 @@ body {
     background-size: cover;
     width: 100vw;
     height: 100vh;
+    color: #fff;
 }
 
 .container {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
     width: 100vw;
     height: auto;
     min-height: 100vh;
     background-color: rgba(0, 0, 0, 0.5);
 }
-
+.Heading{
+    margin-bottom: 40px;
+    font-size: 40px;
+    font-family: sans-serif;
+}
 .box {
     display: flex;
     align-items: center;
@@ -35,6 +41,30 @@ body {
     backdrop-filter: blur(30px);
     border-radius: 20px;
     box-shadow: 0 0 10px rgba(248, 248, 248, 0.5)
+}
+#details{
+margin-top: 20px;
+}
+#details h2,p{
+    /* display: inline-block; */
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.btn{
+    width: 100%;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    outline: none;
+    cursor: pointer;
+    padding: 10px 0;
+    border-radius: 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px   ;
 }
 
 .drop-down {
