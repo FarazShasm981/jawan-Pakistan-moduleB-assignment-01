@@ -650,15 +650,19 @@ function searchModels() {
   console.log("on change function");
 }
 function getData() {
-  let b = mobiles[model.value];
-  let modelValue = mobiles[brand.value][model.value];
+  let checkBrand = brand.value
+  let checkModel = model.value;
+  
+  if(!mobiles[checkBrand]){
+    alert("Please Select Brand")
+    return;
+  }
+  if(!mobiles[checkBrand][checkModel]){
+    alert("Invalid Model Selected")
+    return;
+  }
+  let modelValue = mobiles[checkBrand][checkModel];
   console.log(modelValue);
-  
-  let camera = modelValue.memory.ram ;
-  console.log(camera);
-  
-
-
   div.innerHTML = `<div>
  <h2>Model Brand : ${modelValue.brand}</h2>
  <h2>Processor : ${modelValue.processor}</h2>
@@ -667,6 +671,7 @@ function getData() {
  <h2>Operating System : ${modelValue.operatingSystem}</h2>
  <h2>Battery Capacity : ${modelValue.battery}MAH</h2>
  </div>`;
+ 
 }
 
 
